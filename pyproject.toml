@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "phpipam-mcp-server"
 version = "1.0.0"
 description = "MCP server for phpIPAM IP address management and network infrastructure"
-authors = [{name = "Romain Poulard", email = "rpoulard@example.com"}]
+authors = [{name = "0xEkho"}]
 license = {text = "MIT"}
 readme = "README.md"
 requires-python = ">=3.11"
@@ -29,8 +29,8 @@ classifiers = [
 keywords = ["mcp", "phpipam", "ipam", "network", "ip-management"]
 
 [project.urls]
-Homepage = "https://github.com/rpoulard/phpIPAM-MCP"
-Repository = "https://github.com/rpoulard/phpIPAM-MCP"
+Homepage = "https://github.com/0xEkho/phpIPAM-MCP"
+Repository = "https://github.com/0xEkho/phpIPAM-MCP"
 
 [project.optional-dependencies]
 dev = [

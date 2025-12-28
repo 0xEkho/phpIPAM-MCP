@@ -305,6 +305,6 @@ ports:
 
 ## Support
 
-- **Issues**: [GitHub Issues](https://github.com/rpoulard/phpIPAM-MCP/issues)
+- **Issues**: [GitHub Issues](https://github.com/0xEkho/phpIPAM-MCP/issues)
 - **Documentation**: [Main README](../README.md)
 - **Examples**: [Usage Examples](../examples/)

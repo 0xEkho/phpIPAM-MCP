@@ -87,4 +87,4 @@ Use natural language with Claude Desktop or compatible clients:
 
 - **Documentation**: [Main README](../README.md)
 - **Deployment**: [Deploy Guide](../deploy/README.md)
-- **Issues**: [GitHub Issues](https://github.com/rpoulard/phpIPAM-MCP/issues)
+- **Issues**: [GitHub Issues](https://github.com/0xEkho/phpIPAM-MCP/issues)
