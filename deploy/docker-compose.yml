@@ -1,0 +1,37 @@
+version: '3.8'
+
+services:
+  phpipam-mcp-server:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    container_name: phpipam-mcp-server
+    restart: unless-stopped
+    ports:
+      - "8081:8081"
+    environment:
+      PHPIPAM_URL: ${PHPIPAM_URL}
+      PHPIPAM_APP_ID: ${PHPIPAM_APP_ID}
+      PHPIPAM_APP_CODE: ${PHPIPAM_APP_CODE}
+      PHPIPAM_VERIFY_SSL: ${PHPIPAM_VERIFY_SSL:-true}
+      PHPIPAM_TIMEOUT: ${PHPIPAM_TIMEOUT:-30}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    env_file:
+      - .env
+    healthcheck:
+      test: ["CMD", "python", "-c", "import requests; requests.get('http://localhost:8081/healthz', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 5s
+    networks:
+      - phpipam-network
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+networks:
+  phpipam-network:
+    driver: bridge
